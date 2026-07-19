@@ -1,0 +1,6 @@
+# FIFA World Cup 2026 Smart Stadium Operational Intelligence Platform
+# Core system uses Python 3.8+ Standard Library zero-dependency runtime.
+# Optional dependencies for extended analytics / API hosting:
+# fastapi>=0.100.0
+# uvicorn>=0.22.0
+# pydantic>=2.0.0
